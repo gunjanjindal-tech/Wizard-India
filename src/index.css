@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Funnel Display", sans-serif;
+  font-optical-sizing: auto;
+}
+
